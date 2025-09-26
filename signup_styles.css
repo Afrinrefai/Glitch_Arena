@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000123;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup_form {
+    display: flex;
+    gap: 6px;
+    color: rgb(247, 237, 237);
+    width: 300px;
+    flex-direction: column;
+    padding: 20px;
+    background-color: rgba(128, 128, 128, 0.514);
+    width: fit-content;
+    padding: 20px 40px 20px;
+    border-radius: 0px 10px 10px 0px;
+    border-right: 1px solid rgb(48, 130, 133);
+    border-top: 1px solid rgb(48, 130, 133);
+    border-bottom: 1px solid rgb(48, 130, 133);
+    box-shadow: 3px 3px 3px rgba(44, 87, 112, 0.658);
+}
+
+h2{
+    margin-bottom: 12px;
+    margin-top: 12px;
+    text-align: center;
+    text-shadow: 2px 2px rgb(74, 112, 134);
+}
+
+.form_img {
+    width: 298px;
+    border-radius: 10px 0px 0px 10px;
+    border-left: 1px solid rgb(48, 130, 133);
+    border-top: 1px solid rgb(48, 130, 133);
+    border-bottom: 1px solid rgb(48, 130, 133);
+     box-shadow: 3px 3px 3px rgba(44, 87, 112, 0.658);
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    margin-top: 2%;
+    width: 80%;
+    height: 80%;
+    /* background-image: url("asset/login_bg.png"); */
+    border-radius: 10px;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+
+.check {
+    display: flex;
+    align-items: center;
+}
+
+
+input:focus {
+    border: none;
+    border: 0.5px dashed;
+    color: black;
+    border-image: linear-gradient(to bottom, pink, blue, purple)1;
+}
+
+
+.btn_submit {
+    border: none;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+    padding: 5px;
+}
+
+.btn_submit:active {
+    background-color: blue;
+    color: white;
+}
+
+button:hover {
+    border: 0.5px dashed;
+    border-image: linear-gradient(to bottom, pink, blue, purple)1;
+}
+
+input {
+    border-radius: 5px;
+    padding: 2px 2px 2px 5px;
+    height: 20px;
+    margin-bottom: 5px;
+    border: none;
+}
+
+[placeholder]{
+    padding: 5px;
+    color: black;
+    background-color: rgb(185, 192, 192);
+}
+
+.home_icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+.home_icon:hover{
+    border: 2px solid skyblue;
+}
+
